@@ -4,3 +4,4 @@ I (ryancnelson), welcome ideas here for how to improve this project (that's not 
 
 edit me!
 
+* brainstorming ideas page [https://github.com/ryancnelson/hamchallenge/wiki/challenge-ideas-brainstorming-list]
