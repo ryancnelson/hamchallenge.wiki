@@ -26,6 +26,23 @@
 
 * google for websites like "webSDR stations".  Find one near you (or far away!) and see if it can hear YOU on your radio.  What's the delay/latency?   If it has a waterfall display, see if you can beep tones and then see them appear at the frequency and cadence you sent them.
 
+
+- Build an antenna (roll-up J-pole, tape measure yagi, 10m dipole)
+- General/Extra hams: cut an HF dipole (or EFHW) and make a QSO
+- Make 5 contacts on QRP power
+- Operate on battery power
+- Tune into a W1AW code bulletin broadcast
+- Make contact with W1AW, ISS
+- Decode a SSTV transmission (20m, ISS downlink)
+- Make a contact on 10m, 6m, 2m, 70cm
+- Make a contact on FM and SSB
+- Attend a hamfest
+- Send your callsign (unassisted) in Morse code (either on radio or oscillator)
+- Take a selfie with your Elmer, share on social media
+- Participate in at least 3 different nets (VHF/UHF or HF)
+- Send a radiogram to a ham radio friend
+- Create a POTA account and work at least 10 different POTA stations [nice thing here is you just need to setup the account, you don't have to upload logs or anything]
+
 -----
 # CHATGPT-generated ideas from the initial README:
 
